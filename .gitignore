@@ -1,0 +1,18 @@
+# Qt
+*.user
+*.user.*
+*.pro.user
+*.qmake.stash
+*.qmlproject.user
+*.qmlproject.user.*
+
+# Build folders
+build-*/
+CMakeLists.txt.user
+
+# Qt Creator
+.qtcreator/
+
+# OS
+.DS_Store
+
